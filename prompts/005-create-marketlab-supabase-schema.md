@@ -36,7 +36,6 @@ Create exactly one Supabase migration for these tables:
 - `market_id`
 - `yes_shares_cents`
 - `no_shares_cents`
-- `invested_cents`
 - `created_at` / `updated_at` if consistent with the project
 
 `ledger_entries`:

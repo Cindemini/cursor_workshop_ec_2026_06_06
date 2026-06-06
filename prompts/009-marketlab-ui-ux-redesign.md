@@ -79,7 +79,7 @@ Buy form:
 
 Positions:
 
-- summary row: markets held, invested, Yes/No exposure
+- summary row: markets held, total shares, Yes/No exposure
 - polished cards or table
 - empty and signed-out states
 - links to markets

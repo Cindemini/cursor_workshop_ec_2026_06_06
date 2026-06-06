@@ -30,7 +30,7 @@ Implement in this order:
 
 Users enter fake dollars in the UI, but the database stores cents.
 
-- Display balances and invested amounts as fake dollars, e.g. `$10.00 fake`.
+- Display balances and share amounts as fake dollars, e.g. `$10.00 fake`.
 - Accept inputs like `1`, `1.50`, and `10.00`.
 - Reject more than two decimal places.
 - Convert dollar strings to integer cents server-side.
@@ -75,7 +75,6 @@ On success:
 - deduct balance
 - create or update the user's position
 - increase `yes_shares_cents` or `no_shares_cents`
-- increase `invested_cents`
 - create a `ledger_entries` row
 - return useful success/error results
 - refresh affected UI so balance, market position, and My Positions are current
@@ -108,7 +107,7 @@ Each position should show:
 - market close date
 - Yes shares
 - No shares
-- invested fake amount
+- total shares, computed from Yes shares plus No shares
 
 ## Design
 
@@ -138,7 +137,7 @@ Add focused tests where practical for:
 - empty positions state
 - rendering positions with Yes shares
 - rendering positions with No shares
-- displaying invested fake amount
+- displaying total shares from Yes shares plus No shares
 - linking positions back to market detail pages
 - not exposing positions for another user, if practical
 
@@ -155,7 +154,7 @@ If automated database/RPC/UI tests are not practical, document a short manual pa
 - open My Positions
 - confirm the market appears
 - confirm Yes/No shares are shown correctly
-- confirm invested fake amount is shown
+- confirm total shares are shown correctly
 - confirm the position links back to the market detail page
 - confirm invalid amount rejection
 - confirm overspend rejection
