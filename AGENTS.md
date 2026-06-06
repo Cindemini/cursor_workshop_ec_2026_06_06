@@ -20,7 +20,9 @@ Do not add dependencies or replace the stack unless asked.
 
 ## Skills and Docs
 
-Use relevant installed skills for framework-specific work.
+Project agent skills live in `.agents/skills/`. The lockfile `skills-lock.json` records installed versions; restore with `npx skills experimental_install`.
+
+Read and follow a skill's `SKILL.md` when its description matches the task (Supabase, App Router, shadcn, Vitest, React patterns, UI review).
 
 For Next.js-specific uncertainty, prefer the installed docs in `node_modules/next/dist/docs/`.
 
